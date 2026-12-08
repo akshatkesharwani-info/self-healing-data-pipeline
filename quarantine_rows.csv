@@ -1,0 +1,218 @@
+order_id,customer_id,product,quantity,unit_price,order_date,country,reason,day
+D3-0010,1307,Notebook,,4.19,2026-11-03,India,quantity not a number,3
+D3-0032,1271,Desk Lamp,,21.04,2026-11-03,Unknown,quantity not a number,3
+D3-0038,1285,Headphones,,60.0,2026-11-03,UK,quantity not a number,3
+D3-0124,1323,Water Bottle,,11.54,2026-11-03,UK,quantity not a number,3
+D3-0141,1045,Pen Pack,,2.02,2026-11-03,India,quantity not a number,3
+D3-0148,1012,Notebook,,4.51,2026-11-03,UK,quantity not a number,3
+D3-0165,1269,Backpack,,35.22,2026-11-03,UK,quantity not a number,3
+D3-0187,1204,Headphones,,60.73,2026-11-03,Germany,quantity not a number,3
+D3-0242,1152,Desk Lamp,,20.28,2026-11-03,USA,quantity not a number,3
+D3-0243,1414,Pen Pack,,2.03,2026-11-03,Unknown,quantity not a number,3
+D4-0016,1045,Desk Lamp,2.0,20.35,2027-03-15,Germany,date in the future,4
+D4-0020,1313,Pen Pack,-1.0,1.95,2026-11-04,India,quantity zero or negative,4
+D4-0027,1450,Pen Pack,4.0,1.87,2027-03-15,India,date in the future,4
+D4-0032,1464,Desk Lamp,-1.0,21.07,2026-11-04,Germany,quantity zero or negative,4
+D4-0047,1324,Headphones,4.0,6495.999999999999,2026-11-04,Germany,price outlier (10x above normal),4
+D4-0061,1135,Backpack,2.0,3799.0,2026-11-04,Germany,price outlier (10x above normal),4
+D4-0069,1255,Desk Lamp,-1.0,23.3,2026-11-04,India,quantity zero or negative,4
+D4-0083,1074,Desk Lamp,1.0,24.08,2027-03-15,USA,date in the future,4
+D4-0119,1024,Pen Pack,-1.0,1.89,2026-11-04,Germany,quantity zero or negative,4
+D4-0130,1013,Pen Pack,4.0,1.91,2027-03-15,India,date in the future,4
+D4-0154,1020,Headphones,3.0,6583.0,2026-11-04,Germany,price outlier (10x above normal),4
+D4-0192,1082,Desk Lamp,-1.0,21.57,2026-11-04,USA,quantity zero or negative,4
+D4-0194,1421,Headphones,-1.0,54.12,2026-11-04,India,quantity zero or negative,4
+D4-0200,1004,Desk Lamp,1.0,2018.0,2026-11-04,Germany,price outlier (10x above normal),4
+D4-0218,1288,Notebook,2.0,4.28,2027-03-15,UK,date in the future,4
+D4-0222,1092,Water Bottle,-1.0,13.07,2026-11-04,USA,quantity zero or negative,4
+D4-0287,1162,Backpack,3.0,3569.0,2026-11-04,USA,price outlier (10x above normal),4
+D4-0289,1148,Headphones,-1.0,59.31,2026-11-04,India,quantity zero or negative,4
+D4-0298,1387,Pen Pack,2.0,2.14,2027-03-15,India,date in the future,4
+D4-0330,1123,Headphones,2.0,5880.0,2026-11-04,Germany,price outlier (10x above normal),4
+D4-0344,1436,Notebook,-1.0,4.58,2026-11-04,USA,quantity zero or negative,4
+D4-0345,1410,Water Bottle,5.0,10.96,2027-03-15,UK,date in the future,4
+D4-0354,1205,Desk Lamp,3.0,2385.0,2026-11-04,India,price outlier (10x above normal),4
+D4-0358,1281,Backpack,2.0,33.29,2027-03-15,India,date in the future,4
+D4-0382,1492,Notebook,2.0,4.2,2027-03-15,USA,date in the future,4
+D4-0390,1363,Headphones,-1.0,65.36,2026-11-04,India,quantity zero or negative,4
+D4-0393,1275,Desk Lamp,-1.0,22.72,2026-11-04,India,quantity zero or negative,4
+D6-0000,1034,UNKNOWN,5.0,36.92,2026-11-06,India,unknown product,6
+D6-0004,1326,UNKNOWN,1.0,2.11,2026-11-06,India,unknown product,6
+D6-0005,1134,UNKNOWN,4.0,1.98,2026-11-06,USA,unknown product,6
+D6-0006,1481,UNKNOWN,2.0,55.66,2026-11-06,UK,unknown product,6
+D6-0008,1432,UNKNOWN,4.0,1.87,2026-11-06,India,unknown product,6
+D6-0012,1023,UNKNOWN,5.0,4.22,2026-11-06,UK,unknown product,6
+D6-0013,1206,UNKNOWN,1.0,57.75,2026-11-06,India,unknown product,6
+D6-0015,1268,UNKNOWN,3.0,4.12,2026-11-06,USA,unknown product,6
+D6-0016,1256,UNKNOWN,5.0,1.9,2026-11-06,Germany,unknown product,6
+D6-0017,1117,UNKNOWN,1.0,33.29,2026-11-06,UK,unknown product,6
+D6-0019,1381,UNKNOWN,3.0,58.75,2026-11-06,USA,unknown product,6
+D6-0021,1003,UNKNOWN,2.0,22.79,2026-11-06,India,unknown product,6
+D6-0023,1063,UNKNOWN,5.0,2.0,2026-11-06,UK,unknown product,6
+D6-0024,1109,UNKNOWN,1.0,12.59,2026-11-06,USA,unknown product,6
+D6-0025,1488,UNKNOWN,2.0,61.83,2026-11-06,UK,unknown product,6
+D6-0027,1309,UNKNOWN,1.0,65.98,2026-11-06,USA,unknown product,6
+D6-0028,1381,UNKNOWN,4.0,4.76,2026-11-06,India,unknown product,6
+D6-0031,1372,UNKNOWN,1.0,34.1,2026-11-06,Germany,unknown product,6
+D6-0033,1041,UNKNOWN,1.0,57.22,2026-11-06,UK,unknown product,6
+D6-0035,1329,UNKNOWN,2.0,36.63,2026-11-06,India,unknown product,6
+D6-0038,1317,UNKNOWN,5.0,31.74,2026-11-06,Germany,unknown product,6
+D6-0039,1465,UNKNOWN,1.0,32.04,2026-11-06,Germany,unknown product,6
+D6-0040,1369,UNKNOWN,4.0,1.85,2026-11-06,USA,unknown product,6
+D6-0041,1144,UNKNOWN,1.0,34.07,2026-11-06,USA,unknown product,6
+D6-0045,1425,UNKNOWN,5.0,22.25,2026-11-06,India,unknown product,6
+D6-0047,1302,UNKNOWN,3.0,56.95,2026-11-06,Germany,unknown product,6
+D6-0054,1131,UNKNOWN,1.0,21.09,2026-11-06,UK,unknown product,6
+D6-0057,1411,UNKNOWN,4.0,22.89,2026-11-06,UK,unknown product,6
+D6-0058,1338,UNKNOWN,5.0,2.11,2026-11-06,Germany,unknown product,6
+D6-0059,1130,UNKNOWN,4.0,65.06,2026-11-06,Germany,unknown product,6
+D6-0060,1145,UNKNOWN,4.0,4.51,2026-11-06,India,unknown product,6
+D6-0063,1487,UNKNOWN,3.0,35.82,2026-11-06,USA,unknown product,6
+D6-0064,1353,UNKNOWN,3.0,1.84,2026-11-06,Germany,unknown product,6
+D6-0067,1448,UNKNOWN,3.0,61.88,2026-11-06,USA,unknown product,6
+D6-0068,1219,UNKNOWN,5.0,12.04,2026-11-06,India,unknown product,6
+D6-0069,1461,UNKNOWN,3.0,22.24,2026-11-06,Germany,unknown product,6
+D6-0073,1309,UNKNOWN,4.0,1.85,2026-11-06,Germany,unknown product,6
+D6-0077,1428,UNKNOWN,2.0,20.89,2026-11-06,USA,unknown product,6
+D6-0078,1181,UNKNOWN,1.0,4.74,2026-11-06,UK,unknown product,6
+D6-0085,1326,UNKNOWN,3.0,36.94,2026-11-06,USA,unknown product,6
+D6-0087,1325,UNKNOWN,2.0,35.72,2026-11-06,USA,unknown product,6
+D6-0090,1174,UNKNOWN,2.0,4.86,2026-11-06,India,unknown product,6
+D6-0094,1343,UNKNOWN,2.0,59.24,2026-11-06,Germany,unknown product,6
+D6-0099,1212,UNKNOWN,3.0,20.77,2026-11-06,UK,unknown product,6
+D6-0100,1489,UNKNOWN,2.0,1.81,2026-11-06,USA,unknown product,6
+D6-0102,1025,UNKNOWN,1.0,23.75,2026-11-06,UK,unknown product,6
+D6-0103,1428,UNKNOWN,1.0,2.02,2026-11-06,Germany,unknown product,6
+D6-0107,1044,UNKNOWN,2.0,22.75,2026-11-06,Germany,unknown product,6
+D6-0110,1401,UNKNOWN,5.0,2.04,2026-11-06,India,unknown product,6
+D6-0113,1090,UNKNOWN,5.0,57.23,2026-11-06,UK,unknown product,6
+D6-0117,1129,UNKNOWN,5.0,33.26,2026-11-06,India,unknown product,6
+D6-0119,1150,UNKNOWN,1.0,4.17,2026-11-06,India,unknown product,6
+D6-0120,1049,UNKNOWN,3.0,55.72,2026-11-06,USA,unknown product,6
+D6-0123,1131,UNKNOWN,3.0,2.04,2026-11-06,USA,unknown product,6
+D6-0125,1056,UNKNOWN,5.0,55.55,2026-11-06,UK,unknown product,6
+D6-0127,1065,UNKNOWN,1.0,11.3,2026-11-06,UK,unknown product,6
+D6-0132,1132,UNKNOWN,4.0,10.82,2026-11-06,Germany,unknown product,6
+D6-0133,1406,UNKNOWN,2.0,12.39,2026-11-06,India,unknown product,6
+D6-0136,1222,UNKNOWN,5.0,60.3,2026-11-06,India,unknown product,6
+D6-0138,1480,UNKNOWN,5.0,4.66,2026-11-06,USA,unknown product,6
+D6-0139,1161,UNKNOWN,5.0,1.8,2026-11-06,India,unknown product,6
+D6-0141,1416,UNKNOWN,2.0,21.8,2026-11-06,USA,unknown product,6
+D6-0143,1025,UNKNOWN,4.0,2.06,2026-11-06,Germany,unknown product,6
+D6-0144,1378,UNKNOWN,5.0,4.73,2026-11-06,Germany,unknown product,6
+D6-0145,1478,UNKNOWN,4.0,21.01,2026-11-06,Germany,unknown product,6
+D6-0150,1452,UNKNOWN,5.0,20.43,2026-11-06,Germany,unknown product,6
+D6-0152,1003,UNKNOWN,1.0,4.5,2026-11-06,USA,unknown product,6
+D6-0153,1040,UNKNOWN,4.0,4.86,2026-11-06,Germany,unknown product,6
+D6-0155,1497,UNKNOWN,4.0,33.32,2026-11-06,UK,unknown product,6
+D6-0158,1407,UNKNOWN,4.0,57.07,2026-11-06,UK,unknown product,6
+D6-0159,1453,UNKNOWN,5.0,23.91,2026-11-06,UK,unknown product,6
+D6-0160,1032,UNKNOWN,1.0,65.3,2026-11-06,UK,unknown product,6
+D6-0162,1057,UNKNOWN,3.0,12.45,2026-11-06,Germany,unknown product,6
+D6-0167,1043,UNKNOWN,5.0,63.53,2026-11-06,UK,unknown product,6
+D6-0168,1288,UNKNOWN,3.0,22.11,2026-11-06,USA,unknown product,6
+D6-0170,1189,UNKNOWN,2.0,62.06,2026-11-06,Germany,unknown product,6
+D6-0172,1233,UNKNOWN,1.0,37.78,2026-11-06,USA,unknown product,6
+D6-0175,1337,UNKNOWN,5.0,1.95,2026-11-06,Germany,unknown product,6
+D6-0177,1169,UNKNOWN,5.0,37.7,2026-11-06,UK,unknown product,6
+D6-0178,1452,UNKNOWN,1.0,34.71,2026-11-06,India,unknown product,6
+D6-0179,1004,UNKNOWN,1.0,57.52,2026-11-06,USA,unknown product,6
+D6-0180,1062,UNKNOWN,4.0,36.23,2026-11-06,India,unknown product,6
+D6-0185,1309,UNKNOWN,5.0,4.85,2026-11-06,Germany,unknown product,6
+D6-0187,1473,UNKNOWN,4.0,1.81,2026-11-06,UK,unknown product,6
+D6-0188,1472,UNKNOWN,2.0,32.28,2026-11-06,India,unknown product,6
+D6-0189,1464,UNKNOWN,5.0,32.55,2026-11-06,UK,unknown product,6
+D6-0194,1471,UNKNOWN,2.0,1.97,2026-11-06,Germany,unknown product,6
+D6-0195,1459,UNKNOWN,5.0,34.79,2026-11-06,India,unknown product,6
+D6-0200,1365,UNKNOWN,2.0,12.83,2026-11-06,UK,unknown product,6
+D6-0201,1253,UNKNOWN,2.0,57.91,2026-11-06,USA,unknown product,6
+D6-0203,1218,UNKNOWN,4.0,20.18,2026-11-06,Germany,unknown product,6
+D6-0208,1466,UNKNOWN,3.0,24.03,2026-11-06,Germany,unknown product,6
+D6-0209,1191,UNKNOWN,4.0,4.2,2026-11-06,India,unknown product,6
+D6-0212,1394,UNKNOWN,4.0,36.06,2026-11-06,Germany,unknown product,6
+D6-0215,1262,UNKNOWN,2.0,31.54,2026-11-06,India,unknown product,6
+D6-0216,1494,UNKNOWN,1.0,31.6,2026-11-06,Germany,unknown product,6
+D6-0217,1130,UNKNOWN,5.0,32.49,2026-11-06,UK,unknown product,6
+D6-0218,1062,UNKNOWN,2.0,23.94,2026-11-06,India,unknown product,6
+D6-0222,1024,UNKNOWN,2.0,13.16,2026-11-06,UK,unknown product,6
+D6-0223,1088,UNKNOWN,4.0,4.16,2026-11-06,India,unknown product,6
+D6-0224,1153,UNKNOWN,4.0,36.74,2026-11-06,UK,unknown product,6
+D6-0225,1358,UNKNOWN,1.0,11.71,2026-11-06,UK,unknown product,6
+D6-0226,1364,UNKNOWN,2.0,64.47,2026-11-06,USA,unknown product,6
+D6-0228,1335,UNKNOWN,3.0,1.93,2026-11-06,USA,unknown product,6
+D6-0229,1349,UNKNOWN,2.0,23.89,2026-11-06,India,unknown product,6
+D6-0232,1412,UNKNOWN,4.0,4.68,2026-11-06,India,unknown product,6
+D6-0233,1158,UNKNOWN,3.0,4.21,2026-11-06,UK,unknown product,6
+D6-0234,1143,UNKNOWN,4.0,20.07,2026-11-06,Germany,unknown product,6
+D6-0235,1192,UNKNOWN,2.0,2.05,2026-11-06,India,unknown product,6
+D6-0236,1058,UNKNOWN,4.0,21.63,2026-11-06,India,unknown product,6
+D6-0241,1099,UNKNOWN,4.0,58.71,2026-11-06,USA,unknown product,6
+D6-0242,1031,UNKNOWN,1.0,64.93,2026-11-06,India,unknown product,6
+D6-0245,1189,UNKNOWN,5.0,20.7,2026-11-06,USA,unknown product,6
+D6-0247,1425,UNKNOWN,2.0,62.45,2026-11-06,India,unknown product,6
+D6-0248,1091,UNKNOWN,5.0,11.57,2026-11-06,India,unknown product,6
+D6-0251,1401,UNKNOWN,5.0,4.94,2026-11-06,USA,unknown product,6
+D6-0252,1133,UNKNOWN,1.0,4.43,2026-11-06,UK,unknown product,6
+D6-0253,1441,UNKNOWN,3.0,21.25,2026-11-06,UK,unknown product,6
+D6-0254,1350,UNKNOWN,4.0,12.05,2026-11-06,USA,unknown product,6
+D6-0259,1103,UNKNOWN,4.0,56.53,2026-11-06,USA,unknown product,6
+D6-0260,1358,UNKNOWN,4.0,11.66,2026-11-06,USA,unknown product,6
+D6-0261,1284,UNKNOWN,3.0,4.36,2026-11-06,UK,unknown product,6
+D6-0262,1174,UNKNOWN,3.0,33.91,2026-11-06,Germany,unknown product,6
+D6-0268,1048,UNKNOWN,4.0,12.67,2026-11-06,India,unknown product,6
+D6-0270,1222,UNKNOWN,3.0,2.07,2026-11-06,UK,unknown product,6
+D6-0271,1139,UNKNOWN,1.0,2.09,2026-11-06,USA,unknown product,6
+D6-0273,1439,UNKNOWN,2.0,13.03,2026-11-06,UK,unknown product,6
+D6-0274,1414,UNKNOWN,1.0,36.21,2026-11-06,USA,unknown product,6
+D6-0276,1223,UNKNOWN,2.0,20.67,2026-11-06,Germany,unknown product,6
+D6-0278,1006,UNKNOWN,3.0,4.39,2026-11-06,USA,unknown product,6
+D6-0282,1257,UNKNOWN,2.0,11.9,2026-11-06,USA,unknown product,6
+D6-0283,1421,UNKNOWN,4.0,22.25,2026-11-06,Germany,unknown product,6
+D6-0287,1118,UNKNOWN,1.0,62.57,2026-11-06,India,unknown product,6
+D6-0288,1398,UNKNOWN,5.0,62.86,2026-11-06,USA,unknown product,6
+D6-0289,1095,UNKNOWN,4.0,4.2,2026-11-06,UK,unknown product,6
+D6-0290,1029,UNKNOWN,1.0,2.17,2026-11-06,USA,unknown product,6
+D6-0296,1036,UNKNOWN,3.0,4.07,2026-11-06,UK,unknown product,6
+D6-0298,1255,UNKNOWN,3.0,65.43,2026-11-06,USA,unknown product,6
+D6-0299,1226,UNKNOWN,1.0,56.77,2026-11-06,USA,unknown product,6
+D6-0303,1033,UNKNOWN,4.0,12.2,2026-11-06,UK,unknown product,6
+D6-0307,1477,UNKNOWN,3.0,21.37,2026-11-06,USA,unknown product,6
+D6-0310,1300,UNKNOWN,5.0,54.78,2026-11-06,India,unknown product,6
+D6-0314,1156,UNKNOWN,5.0,36.66,2026-11-06,UK,unknown product,6
+D6-0316,1101,UNKNOWN,3.0,23.64,2026-11-06,India,unknown product,6
+D6-0317,1454,UNKNOWN,4.0,62.24,2026-11-06,India,unknown product,6
+D6-0321,1029,UNKNOWN,2.0,11.14,2026-11-06,USA,unknown product,6
+D6-0322,1433,UNKNOWN,2.0,4.33,2026-11-06,UK,unknown product,6
+D6-0323,1290,UNKNOWN,1.0,4.07,2026-11-06,USA,unknown product,6
+D6-0324,1356,UNKNOWN,2.0,21.26,2026-11-06,UK,unknown product,6
+D6-0328,1026,UNKNOWN,2.0,61.72,2026-11-06,Germany,unknown product,6
+D6-0329,1102,UNKNOWN,5.0,36.02,2026-11-06,USA,unknown product,6
+D6-0333,1052,UNKNOWN,3.0,36.33,2026-11-06,India,unknown product,6
+D6-0336,1081,UNKNOWN,2.0,35.94,2026-11-06,UK,unknown product,6
+D6-0337,1357,UNKNOWN,1.0,65.66,2026-11-06,UK,unknown product,6
+D6-0338,1111,UNKNOWN,4.0,64.15,2026-11-06,India,unknown product,6
+D6-0340,1347,UNKNOWN,2.0,1.84,2026-11-06,India,unknown product,6
+D6-0341,1183,UNKNOWN,1.0,4.22,2026-11-06,USA,unknown product,6
+D6-0343,1033,UNKNOWN,5.0,2.17,2026-11-06,USA,unknown product,6
+D6-0347,1204,UNKNOWN,1.0,38.15,2026-11-06,UK,unknown product,6
+D6-0349,1075,UNKNOWN,3.0,4.51,2026-11-06,USA,unknown product,6
+D6-0351,1302,UNKNOWN,5.0,62.55,2026-11-06,Germany,unknown product,6
+D6-0354,1375,UNKNOWN,3.0,2.03,2026-11-06,USA,unknown product,6
+D6-0358,1002,UNKNOWN,5.0,4.92,2026-11-06,Germany,unknown product,6
+D6-0359,1374,UNKNOWN,5.0,4.48,2026-11-06,Germany,unknown product,6
+D6-0360,1438,UNKNOWN,2.0,2.08,2026-11-06,India,unknown product,6
+D6-0363,1101,UNKNOWN,4.0,1.92,2026-11-06,USA,unknown product,6
+D6-0364,1231,UNKNOWN,3.0,24.07,2026-11-06,Germany,unknown product,6
+D6-0366,1026,UNKNOWN,2.0,59.11,2026-11-06,Germany,unknown product,6
+D6-0370,1362,UNKNOWN,3.0,20.11,2026-11-06,UK,unknown product,6
+D6-0372,1249,UNKNOWN,3.0,2.07,2026-11-06,USA,unknown product,6
+D6-0374,1383,UNKNOWN,1.0,10.95,2026-11-06,USA,unknown product,6
+D6-0375,1187,UNKNOWN,5.0,10.93,2026-11-06,Germany,unknown product,6
+D6-0378,1031,UNKNOWN,3.0,4.17,2026-11-06,USA,unknown product,6
+D6-0382,1183,UNKNOWN,2.0,1.91,2026-11-06,India,unknown product,6
+D6-0383,1149,UNKNOWN,2.0,4.89,2026-11-06,India,unknown product,6
+D6-0390,1008,UNKNOWN,2.0,12.28,2026-11-06,USA,unknown product,6
+D6-0391,1149,UNKNOWN,5.0,11.1,2026-11-06,USA,unknown product,6
+D6-0393,1277,UNKNOWN,4.0,36.1,2026-11-06,USA,unknown product,6
+D6-0396,1271,UNKNOWN,1.0,1.94,2026-11-06,USA,unknown product,6
+D6-0398,1052,UNKNOWN,2.0,23.13,2026-11-06,UK,unknown product,6
