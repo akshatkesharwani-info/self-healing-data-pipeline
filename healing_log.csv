@@ -1,0 +1,20 @@
+day,stage,issue,action,rows
+2,schema,column 'cust_id' instead of 'customer_id',renamed back,0
+2,schema,column 'price_per_unit' instead of 'unit_price',renamed back,0
+2,schema,new unexpected column(s) ['promo_code'],ignored (not loaded),0
+3,types,messy product names (spaces / lower case) or unknown names,cleaned to standard names,50
+3,types,prices written as text with $,removed $ and converted to number,60
+3,types,quantity stored as text,converted to number,390
+3,rows,missing / unreadable price,filled with reference price of the product,25
+3,rows,missing country,filled with 'Unknown',15
+3,rows,bad rows: quantity not a number,sent to quarantine,10
+4,rows,duplicate order_id inside the batch,"kept first, removed rest",20
+4,rows,order_id already in warehouse (re-sent rows),skipped,10
+4,rows,bad rows: date in the future,sent to quarantine,9
+4,rows,bad rows: quantity zero or negative,sent to quarantine,11
+4,rows,bad rows: price outlier (10x above normal),sent to quarantine,7
+5,ingest,source failed 2 time(s),"retried with backoff, worked on attempt 3",0
+5,rows,missing country,filled with 'Unknown',10
+6,rows,bad rows: unknown product,sent to quarantine,180
+6,breaker,45% of rows bad,"nothing loaded, whole batch quarantined, alert raised",180
+7,breaker,empty batch,"nothing loaded, alert raised",0
