@@ -1,0 +1,8 @@
+day,rows_in,attempts,schema_fixes,type_fixes,dups_removed,price_filled,country_filled,quarantined,loaded,status
+1,400,1,0,0,0,0,0,0,400,LOADED
+2,400,1,3,0,0,0,0,0,400,LOADED after healing
+3,400,1,0,110,0,25,15,10,390,LOADED after healing
+4,430,1,0,0,30,0,0,27,373,LOADED after healing
+5,400,3,0,0,0,0,10,0,400,LOADED after healing
+6,400,1,0,0,0,0,0,180,0,HALTED - 45% bad rows (limit 30%)
+7,0,1,0,0,0,0,0,0,0,HALTED - empty batch
